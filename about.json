@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "community",
+      "title": {
+        "zh-CN": "社区与支持",
+        "en-US": "Community",
+        "ja-JP": "コミュニティ",
+        "ko-KR": "커뮤니티"
+      },
+      "rows": [
+        {
+          "type": "link",
+          "id": "discord",
+          "icon": "discord",
+          "copyable": true,
+          "label": {
+            "zh-CN": "Discord 频道",
+            "en-US": "Discord",
+            "ja-JP": "Discord",
+            "ko-KR": "Discord"
+          },
+          "description": {
+            "zh-CN": "加入官方社区获取最新动态与帮助",
+            "en-US": "Join our community for news and help",
+            "ja-JP": "公式コミュニティに参加して最新情報をチェック",
+            "ko-KR": "공식 커뮤니티에 참여해 최신 소식을 확인하세요"
+          },
+          "url": "https://discord.gg/7jSP4qqkM"
+        },
+        {
+          "type": "link",
+          "id": "github",
+          "icon": "github",
+          "label": {
+            "default": "GitHub"
+          },
+          "description": {
+            "zh-CN": "开源仓库与项目主页",
+            "en-US": "Open source repositories",
+            "ja-JP": "オープンソースリポジトリ",
+            "ko-KR": "오픈소스 저장소"
+          },
+          "url": "https://github.com/bainiao404"
+        },
+        {
+          "type": "link",
+          "id": "feedback",
+          "icon": "chat",
+          "label": {
+            "zh-CN": "意见反馈",
+            "en-US": "Feedback",
+            "ja-JP": "フィードバック",
+            "ko-KR": "피드백"
+          },
+          "description": {
+            "zh-CN": "问题与建议请提交至 Issues",
+            "en-US": "Report issues or suggestions",
+            "ja-JP": "問題や提案は Issues へ",
+            "ko-KR": "문제 및 제안은 Issues에 남겨주세요"
+          },
+          "url": "https://github.com/bainiao404/BaiNiaoGKD-Feedback/issues"
+        }
+      ]
+    },
+    {
+      "id": "notices",
+      "title": {
+        "zh-CN": "公告",
+        "en-US": "Announcements",
+        "ja-JP": "お知らせ",
+        "ko-KR": "공지"
+      },
+      "rows": [
+        {
+          "type": "notice",
+          "tone": "info",
+          "text": {
+            "zh-CN": "本页信息会从 GitHub 自动同步，更新频道或公告无需重新发布启动器。",
+            "en-US": "This page syncs from GitHub automatically, so channel or announcement updates require no launcher release.",
+            "ja-JP": "このページは GitHub から自動で同期されるため、チャンネルやお知らせの更新にランチャーの再配布は不要です。",
+            "ko-KR": "이 페이지는 GitHub에서 자동으로 동기화되므로, 채널이나 공지 변경 시 런처를 다시 배포할 필요가 없습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
