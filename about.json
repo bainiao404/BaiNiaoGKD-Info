@@ -76,12 +76,7 @@
         {
           "type": "notice",
           "tone": "info",
-          "text": {
-            "zh-CN": "本页信息会从 GitHub 自动同步，更新频道或公告无需重新发布启动器。",
-            "en-US": "This page syncs from GitHub automatically, so channel or announcement updates require no launcher release.",
-            "ja-JP": "このページは GitHub から自動で同期されるため、チャンネルやお知らせの更新にランチャーの再配布は不要です。",
-            "ko-KR": "이 페이지는 GitHub에서 자동으로 동기화되므로, 채널이나 공지 변경 시 런처를 다시 배포할 필요가 없습니다."
-          }
+          "text": ""
         }
       ]
     }
