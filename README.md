@@ -38,5 +38,6 @@
   - `text`：`label` + `value`，静态信息行。
   - `notice`：`text` 多行文本（`\n` 换行保留），`tone` 可选 `info` / `warning` / `success`。
 - 限制：sections ≤ 10、每节 rows ≤ 30；label ≤ 80、description ≤ 200、value ≤ 300、notice ≤ 2000 字符。
+- 文案为空（空串或纯空白）的行会被启动器隐藏；某节所有行都被隐藏时，该节标题与卡片整节不显示。
 - 不支持 HTML/Markdown 与远端图片（安全考虑）。非法行会被启动器丢弃；整份文档非法时回退到启动器内置面板。
 - 拉取通道：`raw.githubusercontent.com` 主源 → `cdn.jsdelivr.net` 镜像（启动器自带缓存与内置回退）。
